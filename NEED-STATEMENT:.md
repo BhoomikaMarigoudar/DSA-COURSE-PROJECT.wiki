@@ -1,1 +1,0 @@
-**Can we develop algorithms and tools to help businesses design, manage, and optimize their warehouses in order to improve efficiency, reduce costs, and minimize environmental impact?**
