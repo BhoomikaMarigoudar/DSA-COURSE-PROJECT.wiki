@@ -1,0 +1,11 @@
+
+| Sl. No. | Functionality Name | Known | Unknown | Principles Applicable | Algorithms | Data Structures |
+|--|--------------------------|----------------------------------------------|--------------------------------------------------------------|----------------------------|-----------------------------|-------------------------|
+| 1 | User Signup | Creating user accounts with unique usernames and passwords. | Implementing secure password storage, ensuring unique username and password validation. | Brute force/space and time trade-off, Security: Hashing for password storage | Brute force for string check during username and password validation | Hash table |
+| 2 | User Login | Checking for valid usernames and passwords. | Managing failed login attempts to prevent brute force attacks, ensuring secure authentication. | Brute force/space and time trade-off, Security: Hashing for password comparison | Brute force for string check during login credential validation | Hash table |
+| 3 | Store Item | Storing items using arrays or linked lists. | Choosing between arrays and linked lists based on operations needed (addition, deletion, retrieval). | Linear Operation | Basic add/delete operations for arrays or linked lists | Arrays or linked lists |
+| 4 | Find Item | Finding items using linear search, Binary Search. | Finding alternative search algorithms for larger datasets such as binary search using ORDER_ID. | Divide and conquer | Binary Search Algorithm, Merge sort | Arrays, Linked lists |
+| 5 | Display Items | Iterates through the order history list and prints item details. | N/A | Linear Operation | N/A | Linked List (OrderHistoryNode), Arrays, Linked lists |
+| 6 | Update Order Status | Root of the order status history (Segment Tree), customer name, order ID, and order status. | Specific logic for updating the Segment Tree, implementing efficient Segment Tree update logic. | Lazy Propagation | Segment Tree update logic | Segment Tree |
+| 7 | DFS Order Traversal | DFS Order traversal for traversing the orders placed and displaying the same. | Handling empty order history, DFS might not be the most efficient traversal method for large order histories. | DFS | Depth First Search | Linked list |
+| 8 | Delete by OrderID | Deletes the customer information based on OrderID. | N/A | Linear Operation | Deletion Algorithm | Linked list |
